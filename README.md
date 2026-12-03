@@ -49,18 +49,6 @@ Análises em SQL com agrupamentos por faixa de playlists, presença nos charts, 
 Dashboard no Looker Studio com campos calculados para categorias ordenadas.
 📁 Estrutura do repositório
 
-Ajuste os nomes conforme os arquivos que você subiu.
-
-.
-├── README.md
-├── sql/
-│   ├── limpeza_e_views.sql        # views de limpeza + vw_musicas_completa
-│   └── analises_meta_10.sql       # consultas de análise comentadas
-├── notebooks/                     # notebooks do Colab (se houver)
-├── dashboard/
-│   └── dashboard.pdf              # PDF das 6 páginas
-└── docs/
-    └── ficha_tecnica.pdf
 📑 Páginas do dashboard
 Arrasando nos charts: capa com KPIs, mapa e principais achados
 De quando e de onde vêm as músicas?: período de lançamento e países
@@ -74,6 +62,7 @@ Grupos pequenos têm médias instáveis (por exemplo, Austrália com 14 músicas
 Os rótulos de gênero são pouco confiáveis (94 músicas aparecem como "Heavy metal", incluindo artistas de outros estilos). O país é o registrado na base, sem verificação.
 A base cobre apenas músicas de 2023 e usa médias, que são puxadas para cima por poucos grandes sucessos.
 Não é possível responder, com esta base, se a curadoria editorial gera valor, como as playlists editoriais se comparam às demais ou se existe sinal precoce de sucesso.
+
 🔭 Próximos passos
 
 Pedir ao time de Data Engineering:
@@ -81,6 +70,6 @@ Pedir ao time de Data Engineering:
 investimento editorial por faixa;
 marcação de quais playlists são editoriais;
 série diária de streams.
-👩‍💻 Autora
 
+👩‍💻 Autora
 Carolina Barbosa: projeto do curso Dados e IA, Laboratoria.
