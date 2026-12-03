@@ -4,7 +4,7 @@ O que anda junto com o sucesso de uma música no Spotify?
 
 Projeto final do curso Dados e IA (Laboratoria, Rota B). Analisei 834 músicas do Spotify de 2023 para entender como o número de streams se relaciona com playlists, charts, outras plataformas, número de artistas, país, gênero e mês de lançamento. O resultado é um dashboard no Looker Studio com 6 páginas.
 
-🔗 Dashboard:https://datastudio.google.com/s/uOS2kUPVQmI
+🔗 Dashboard: https://datastudio.google.com/s/iTLyEgF7phA
 
 🎯 Contexto e perguntas de negócio
 
@@ -39,15 +39,14 @@ track_in_competition: track_id, in_apple_playlists, in_apple_charts, in_deezer_p
 
 🛠️ Ferramentas
 BigQuery (sandbox): limpeza, views e consultas em SQL
-Python / Google Colab: exploração dos dados
+GitHub: versionamento e hospedagem dos scripts SQL
 Looker Studio: dashboard
-Gems / IA: apoio ao longo do curso
+Claude (IA): apoio na organização do briefing e durante as análises
 🔄 Como o projeto foi feito
 Exploração e limpeza dos dados, com views vw_spotify_limpa e vw_competition_limpa (tratamento de tipos com SAFE_CAST, valores nulos e categorias).
 View unificada vw_musicas_completa: junta as duas bases com LEFT JOIN por track_id e cria a variável n_plataformas_extra (quantas plataformas além do Spotify a música aparece). Resultado: 834 músicas.
-Análises em SQL com agrupamentos por faixa de playlists, presença nos charts, plataformas, número de artistas, mês, país e gênero.
+Análises em SQL, incluindo correlações (CORR), com agrupamentos por faixa de playlists, presença nos charts, plataformas, número de artistas, mês, país e gênero.
 Dashboard no Looker Studio com campos calculados para categorias ordenadas.
-📁 Estrutura do repositório
 
 📑 Páginas do dashboard
 Arrasando nos charts: capa com KPIs, mapa e principais achados
@@ -62,7 +61,6 @@ Grupos pequenos têm médias instáveis (por exemplo, Austrália com 14 músicas
 Os rótulos de gênero são pouco confiáveis (94 músicas aparecem como "Heavy metal", incluindo artistas de outros estilos). O país é o registrado na base, sem verificação.
 A base cobre apenas músicas de 2023 e usa médias, que são puxadas para cima por poucos grandes sucessos.
 Não é possível responder, com esta base, se a curadoria editorial gera valor, como as playlists editoriais se comparam às demais ou se existe sinal precoce de sucesso.
-
 🔭 Próximos passos
 
 Pedir ao time de Data Engineering:
@@ -70,6 +68,6 @@ Pedir ao time de Data Engineering:
 investimento editorial por faixa;
 marcação de quais playlists são editoriais;
 série diária de streams.
-
 👩‍💻 Autora
-Carolina Barbosa: projeto do curso Dados e IA, Laboratoria.
+
+Carolina Barbosa: projeto do curso Dados e IA, Laboratória.
